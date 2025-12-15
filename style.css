@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css?family=Comfortaa');
+
+body {
+    margin: 0;
+    background: #4b2b1f;
+    text-align: center;
+    font-family: 'Comfortaa', sans-serif;
+}
+
+/* ===== ШАПКА ===== */
+.site-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 25px 0 0;
+}
+
+.icon {
+    height: 70px;
+}
+
+.logo {
+    font-size: 60px;
+    color: #f7d496;
+    margin: 0;
+}
+
+.logo-small {
+    font-size: 20px;
+    color: #f7d496;
+}
+
+.subtitle {
+    color: #f7d496;
+    font-size: 20px;
+    margin: 10px 0 30px;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕЙНЕР ===== */
+.card {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto 40px;
+    background: #d8ab85;
+    border-radius: 10px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    color: #4b2b1f
+}
+
+/* ===== МЕНЮ НАВИГАЦИИ ===== */
+.menu {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin: 0 0 40px;
+}
+
+.menu::after {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #4b2b1f;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #FFF3DF;
+    font-size: 20px;
+    padding-bottom: 10px;
+    cursor: pointer;
+}
+
+.menu a.active {
+    border-bottom: 3px solid #4b2b1f;
+    color: #4b2b1f;
+}
+
+/* ===== УНИВЕРСАЛЬНЫЕ КНОПКИ ===== */
+.btn {
+    background: #e6c8ad;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #4b2b1f;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: inherit;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #f0d7c3;
+    transform: translateY(-2px);
+}
+
+.btn.active {
+    background: #4b2b1f;
+    color: #FFF3DF;
+}
+
+.btn.primary {
+    background: #4b2b1f;
+    color: #FFF3DF;
+    font-size: 18px;
+}
+
+.btn.primary:hover {
+    background: #5a3626;
+}
+
+/* ===== СТИЛИ ДЛЯ РЕЦЕПТОВ ===== */
+.recipes-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 0 0 30px;
+}
+
+.recipes-top {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.recipe-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.volume-input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4b2b1f;
+    font-size: 16px;
+    background: rgba(216, 171, 133, 0.3);
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #cc8e62;
+}
+
+#recipe-volume {
+    width: 80px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid #4b2b1f;
+    background: #FFF3DF;
+    color: #4b2b1f;
+    font-family: inherit;
+    font-size: 16px;
+    text-align: center;
+}
+
+.recipe-summary {
+    margin: 0 0 20px;
+    color: #4b2b1f;
+}
+
+.recipe-summary h3 {
+    margin: 0 0 5px;
+    font-size: 24px;
+}
+
+.ingredients {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.ingredient-item {
+    text-align: center;
+    width: 140px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    border: 1px solid rgba(204, 142, 98, 0.3);
+}
+
+.ingredient-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin: 0 0 10px;
+}
+
+.ingredient-item p {
+    font-size: 16px;
+    color: #4b2b1f;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.ingredient-item strong {
+    display: block;
+    margin-top: 5px;
+    font-size: 18px;
+    color: #2c1a10;
+}
+
+.steps-toggle {
+    margin: 20px auto;
+    display: block;
+}
+
+.recipe-steps {
+    margin: 30px 0 0;
+    display: none;
+}
+
+.step {
+    margin: 30px 0;
+    padding: 25px;
+    background: rgba(216, 171, 133, 0.15);
+    border-radius: 12px;
+    border-left: 4px solid #cc8e62;
+}
+
+.step h3 {
+    font-size: 20px;
+    color: #4b2b1f;
+    margin: 0 0 15px;
+    padding: 0 0 10px;
+    border-bottom: 2px dashed #cc8e62;
+}
+
+.step-content {
+    font-size: 16px;
+    color: #5a3626;
+    line-height: 1.6;
+    white-space: pre-line;
+    margin: 0;
+}
+
+.bowl {
+    width: 240px;
+    max-width: 80%;
+    margin: 20px auto;
+    display: block;
+}
+
+/* ===== КАЛЬКУЛЯТОР ===== */
+.calc-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 30px 0 0;
+    flex-wrap: wrap;
+}
+
+.calc-left, .calc-right {
+    width: 40%;
+    min-width: 260px;
+    background: rgba(216, 171, 133, 0.5);
+    border: 2px solid #cc8e62;
+    border-radius: 12px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.calc-left h3, .calc-right h3 {
+    margin: 0 0 15px;
+    color: #4b2b1f;
+}
+
+.calc-left .btn {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    background: #cc8e62;
+    color: #FFF3DF;
+}
+
+.calc-left .btn:hover {
+    background: #b87d52;
+}
+
+.calc-left .btn.active {
+    background: #4b2b1f;
+}
+
+.calc-right label {
+    display: block;
+    margin: 15px 0 5px;
+    color: #4b2b1f;
+}
+
+.calc-right input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #4b2b1f;
+    background: #FFF3DF;
+    color: #4b2b1f;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.calc-right button {
+    margin: 15px 0 0;
+}
+
+/* ===== СЛУЖЕБНЫЕ СТИЛИ ===== */
+.loading {
+    color: #5a3626;
+    font-style: italic;
+    padding: 20px;
+}
+
+.error-message {
+    background: rgba(255, 100, 100, 0.1);
+    border: 2px solid #ff6b6b;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    color: #cc0000;
+}
+
+.recipe-description {
+    margin: 10px 0 20px;
+}
+
+.recipe-desc {
+    font-size: 16px;
+    color: #5a3626;
+    margin: 5px 0 10px;
+    font-style: italic;
+}
+
+.recipe-notes {
+    background: rgba(255, 243, 223, 0.3);
+    border-left: 3px solid #cc8e62;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 0 8px 8px 0;
+}
+
+.recipe-notes pre {
+    white-space: pre-wrap;
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 13px;
+    color: #5a3626;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ===== ПОЛЗУНКИ И ИНПУТЫ ===== */
+
+input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px;
+    background: #cc8e62;
+    border-radius: 4px;
+    outline: none;
+    margin: 10px 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #4b2b1f;
+    border-radius: 50%;
+    border: 2px solid #FFF3DF;
+    cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #4b2b1f;
+    border-radius: 50%;
+    border: 2px solid #FFF3DF;
+    cursor: pointer;
+}
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (max-width: 900px) {
+    .logo { font-size: 48px; }
+    .menu { gap: 50px; }
+}
+
+@media (max-width: 768px) {
+    .recipes-top { flex-direction: column; align-items: center; }
+    .calc-left, .calc-right { width: 90%; }
+}
+
+@media (max-width: 600px) {
+    .icon { height: 55px; }
+    .logo { font-size: 42px; }
+    .menu { gap: 30px; }
+    .menu a { font-size: 18px; }
+    .recipe-buttons { flex-direction: column; align-items: center; }
+    .recipe-buttons .btn { width: 100%; max-width: 280px; }
+    .ingredients { flex-direction: column; align-items: center; }
+    .ingredient-item { width: 100%; max-width: 200px; }
+}
+
+@media (max-width: 480px) {
+    .icon { height: 45px; }
+    .logo { font-size: 32px; }
+    .menu { gap: 20px; }
+    .menu a { font-size: 16px; }
+    .calc-left, .calc-right { width: 100%; }
+    .volume-input-wrapper { flex-direction: column; }
+    #recipe-volume { width: 100%; }
+}

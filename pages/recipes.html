@@ -1,0 +1,29 @@
+<h2>Рецепты</h2>
+
+<div class="recipes-controls">
+    <div class="recipes-top">
+        <div class="recipe-buttons" id="recipe-buttons-container">
+            <div class="loading">Загрузка рецептов...</div>
+        </div>
+
+        <div class="volume-input-wrapper">
+            <label for="recipe-volume">Объём, л:</label>
+            <input type="number" id="recipe-volume" min="1" max="100" step="0.5" value="5">
+        </div>
+    </div>
+</div>
+
+<section class="recipe-summary">
+    <h3 id="recipe-title">Выберите рецепт</h3>
+    <p id="recipe-volume-info">Укажите объём напитка, чтобы увидеть количество ингредиентов.</p>
+</section>
+
+<div class="ingredients" id="ingredients"></div>
+
+<button class="btn primary steps-toggle" id="show-steps-btn">Показать этапы приготовления</button>
+
+<img src="img/bowl.svg" class="bowl" alt="">
+
+<div class="recipe-steps" id="recipe-steps">
+    <!-- Этапы будут загружены динамически -->
+</div>
